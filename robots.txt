@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 搜索引擎收录
+Sitemap: https://qiegewala17-cyber.github.io/-/sitemap.xml
+
+# 禁止抓取图片直接访问（保留给 Google 图片搜索）
+# Allow: /images/
