@@ -174,3 +174,21 @@ footer{background:#071f10;color:rgba(255,255,255,0.4);text-align:center;padding:
 
 
 
+
+/* 微信二维码区 */
+.qr-section { padding: 60px 20px; background: linear-gradient(135deg, #f8f6f2 0%, #e8e4dc 100%); }
+.qr-section h2 { text-align: center; color: var(--p); font-size: 2em; margin-bottom: 10px; }
+.qr-subtitle { text-align: center; color: #888; margin-bottom: 30px; font-size: 1.05em; }
+.qr-card { max-width: 700px; margin: 0 auto; background: #fff; border-radius: 20px; padding: 40px; display: flex; gap: 40px; align-items: center; box-shadow: 0 10px 40px rgba(0,0,0,0.08); flex-wrap: wrap; }
+.qr-img-wrap { flex-shrink: 0; text-align: center; }
+.qr-img { width: 240px; height: 240px; border-radius: 16px; border: 4px solid var(--a); display: block; }
+.qr-tip { margin-top: 12px; font-size: 0.88em; color: #666; }
+.qr-info { flex: 1; min-width: 250px; }
+.qr-info h3 { color: var(--p); font-size: 1.4em; margin-bottom: 8px; }
+.wx-id { font-size: 2em; font-weight: bold; color: var(--a); margin-bottom: 15px; letter-spacing: 1px; }
+.qr-desc { color: #666; margin-bottom: 15px; line-height: 1.6; }
+.qr-hours { color: var(--p); font-size: 0.95em; }
+@media (max-width: 600px) {
+  .qr-card { flex-direction: column; padding: 25px; }
+  .qr-img { width: 200px; height: 200px; }
+}
