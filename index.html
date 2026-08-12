@@ -15,71 +15,30 @@
 <div class="topbar"><span>💬 微信：yyfc36588</span><a href="#contact">联系我们</a></div>
 <nav><div class="logo">🐾 宠物养殖场</div><ul class="nav-links"><li><a href="index.html">首页</a></li><li><a href="sugar-glider.html">蜜袋鼯</a></li><li><a href="fly-squirrel.html">魔王松鼠</a></li><li><a href="chipmunk.html">金花松鼠</a></li><li><a href="snow-squirrel.html">雪地松鼠</a></li><li><a href="marmot.html">土拨鼠</a></li><li><a href="fox.html">狐狸</a></li><li><a href="chipmunk-alt.html">胡蒙</a></li><li><a href="pasta-mouse.html">通心粉鼠</a></li><li><a href="ferret.html">雪貂</a></li></ul><div class="menu-toggle" onclick="toggleMenu()">☰</div></nav>
 <main>
-<section class="hero-video">
-  <video autoplay muted loop playsinline preload="auto">
-    <source src="videos/养殖场宣传.mp4" type="video/mp4">
-  </video>
-  <div class="hero-overlay">
-    <h1>🐾 买宠物就找我<br>专业养殖场直销</h1>
-    <p>蜜袋鼯·魔王松鼠·金花松鼠·雪地松鼠·土拨鼠·狐狸·胡蒙·雪貂·通心粉鼠</p>
-    <p style="font-size:1.1em;opacity:0.85">自有养殖场 · 品种纯正 · 全国发货 · 售后无忧</p>
-    <div class="hero-stats" style="margin-top:30px">
-      <div class="hero-stat"><strong>9</strong><span>品种可选</span></div>
-      <div class="hero-stat"><strong>500+</strong><span>成交客户</span></div>
-      <div class="hero-stat"><strong>3年</strong><span>养殖经验</span></div>
-      <div class="hero-stat"><strong>24h</strong><span>发货</span></div>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1>🐾 买宠物就找我<br>专业养殖场直销</h1>
+      <p>蜜袋鼯·魔王松鼠·金花松鼠·雪地松鼠·土拨鼠·狐狸·胡蒙·雪貂·通心粉鼠</p>
+      <p style="font-size:1.1em;opacity:0.85">自有养殖场 · 品种纯正 · 全国发货 · 售后无忧</p>
+      <div class="hero-stats" style="margin-top:30px">
+        <div class="hero-stat"><strong>9</strong><span>品种可选</span></div>
+        <div class="hero-stat"><strong>500+</strong><span>成交客户</span></div>
+        <div class="hero-stat"><strong>3年</strong><span>养殖经验</span></div>
+        <div class="hero-stat"><strong>24h</strong><span>发货</span></div>
+      </div>
+      <div class="hero-btns" style="margin-top:30px">
+        <a href="#species" class="btn-primary">🧬 查看品种</a>
+        <a href="#" onclick="showWx()" class="btn-outline">💬 加微信咨询</a>
+      </div>
     </div>
-    <div class="hero-btns" style="margin-top:30px">
-      <a href="#videos" class="btn-primary">🎬 观看视频</a>
-      <a href="#" onclick="showWx()" class="btn-outline">💬 加微信咨询</a>
-    </div>
-  </div>
-</section>
-
-<section class="video-section" id="videos">
-  <h2>🎬 实拍视频</h2>
-  <p class="subtitle">真实养殖场拍摄，所见即所得</p>
-  <div class="video-grid">
-    <div class="video-card">
-      <video muted loop playsinline preload="metadata" poster="images/sugar-glider-real-2.jpg">
-        <source src="videos/与人互动的土拨鼠.mp4" type="video/mp4">
-      </video>
-      <p>🐹 与人互动的土拨鼠</p>
-    </div>
-    <div class="video-card">
-      <video muted loop playsinline preload="metadata" poster="images/fox-real-1.jpg">
-        <source src="videos/狐狸.mp4" type="video/mp4">
-      </video>
-      <p>🦊 狐狸展示</p>
-    </div>
-    <div class="video-card">
-      <video muted loop playsinline preload="metadata">
-        <source src="videos/国产土拨鼠.mp4" type="video/mp4">
-      </video>
-      <p>🐹 国产土拨鼠</p>
-    </div>
-    <div class="video-card">
-      <video muted loop playsinline preload="metadata">
-        <source src="videos/黑尾土拨鼠.mp4" type="video/mp4">
-      </video>
-      <p>🐹 黑尾土拨鼠</p>
-    </div>
-    <div class="video-card">
-      <video muted loop playsinline preload="metadata">
-        <source src="videos/雪貂.mp4" type="video/mp4">
-      </video>
-      <p>🦦 雪貂</p>
-    </div>
-    <div class="video-card">
-      <video muted loop playsinline preload="metadata">
-        <source src="videos/养殖场宣传.mp4" type="video/mp4">
-      </video>
-      <p>📹 养殖场环境宣传</p>
+    <div class="hero-img">
+      <img src="images/sugar-glider-real-2.jpg" alt="蜜袋鼯">
     </div>
   </div>
 </section>
 
-<section class="species-section">
+<section class="species-section" id="species">
   <h2>🧬 在售品种</h2>
   <p class="subtitle">点击了解详情，咨询最新报价</p>
   <div class="species-cards">
@@ -102,7 +61,7 @@
       </div>
     </a>
     <a href="marmot.html" class="species-card">
-      <div class="species-card-img"><img src="images/fox-real-1.jpg" alt="土拨鼠"></div>
+      <div class="species-card-img"><img src="images/marmot-real-1.jpg" alt="土拨鼠"></div>
       <div class="species-card-body">
         <span class="badge hot">新到</span>
         <h3>🐹 土拨鼠</h3>
@@ -120,7 +79,7 @@
       </div>
     </a>
     <a href="ferret.html" class="species-card">
-      <div class="species-card-img"><img src="images/fox-real-1.jpg" alt="雪貂"></div>
+      <div class="species-card-img"><img src="images/ferret-real-1.jpg" alt="雪貂"></div>
       <div class="species-card-body">
         <span class="badge">新到</span>
         <h3>🦦 雪貂</h3>
@@ -201,7 +160,8 @@
   </div>
 </section>
 </main>
-<div class="footer-contact" id="contact"><h2>📞 联系我们</h2><p class="sub">专业的宠物销售与咨询服务 · 每天 9:00 - 21:00</p><div class="contact-grid"><div class="contact-item"><div class="ci-icon">💬</div><strong>yyfc36588</strong><small>微信</small></div></div><div class="wechat-note">💡 咨询时请说明想要的品种、预算，我们会为你推荐最合适的</div></div><footer><p>© 2026 宠物养殖场 - 专注宠物销售 | 仅作为销售宣传使用</p></footer>
+<div class="footer-contact" id="contact"><h2>📞 联系我们</h2><p class="sub">专业的宠物销售与咨询服务 · 每天 9:00 - 21:00</p><div class="contact-grid"><div class="contact-item"><div class="ci-icon">💬</div><strong>yyfc36588</strong><small>微信</small></div></div><div class="wechat-note">💡 咨询时请说明想要的品种、预算，我们会为你推荐最合适的</div></div>
+<footer><p>© 2026 宠物养殖场 - 专注宠物销售 | 仅作为销售宣传使用</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
